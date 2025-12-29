@@ -1,0 +1,28 @@
+{
+  "name": "onfilein",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ManuUseGitHub/onfilein.git"
+  },
+  "keywords": [
+    "io",
+    "file",
+    "pipe",
+    "stdin"
+  ],
+  "author": "Jean Luc Emmanuel VERHANNEMAN",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ManuUseGitHub/onfilein/issues"
+  },
+  "homepage": "https://github.com/ManuUseGitHub/onfilein#readme",
+  "description": "",
+  "dependencies": {
+    "reargv": "^1.0.2"
+  }
+}
